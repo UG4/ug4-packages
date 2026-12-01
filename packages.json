@@ -494,6 +494,15 @@
 				}
 			]
 		},
+	    {
+                        "name":                         "PhreeqC",
+                        "url":                          "https://github.com/UG4/plugin_PhreeqC.git",
+                        "repoType":                     "git",
+                        "defaultBranch":        "master",
+                        "prefix":                       "plugins",
+                        "license":                      "lgpl_ug4",
+                        "categories":           ["ug4", "plugins"]
+                },
 		{
 			"name":				"Poroelasticity",
 			"url":				"https://github.com/UG4/plugin_Poroelasticity.git",
